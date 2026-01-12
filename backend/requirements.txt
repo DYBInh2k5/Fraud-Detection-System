@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
+sqlalchemy
+pydantic
+python-multipart
+joblib
+matplotlib
+seaborn
+plotly
